@@ -10,7 +10,11 @@ $(call inherit-product, device/huawei/hi3660/common.mk)
 # Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/tablet_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/tablet_core_hardware.xml
-    
+
+# Ramdisk
+PRODUCT_PACKAGES += \
+    init.mediapadm5wifi.rc
+  
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
