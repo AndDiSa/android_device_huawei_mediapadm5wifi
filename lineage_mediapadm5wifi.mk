@@ -31,5 +31,7 @@ PRODUCT_MODEL := MediaPad-M5
 PRODUCT_BUILD_PROP_OVERRIDES += \
     PRIVATE_BUILD_DESC="CMR-W09-user 9.1.0 HUAWEICMR-W09 381-OVS-LGRP4 release-keys"
 
+PRODUCT_PROPERTY_OVERRIDES += ro.carrier=wifi-only
+
 # Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
 BUILD_FINGERPRINT := "HUAWEI/CMR-W09/HWCMR09:9/HUAWEICMR-W09/9.1.0.335C432:user/release-keys"
