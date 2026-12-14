@@ -18,6 +18,11 @@ PRODUCT_COPY_FILES += \
 # Ramdisk
 PRODUCT_PACKAGES += \
     init.mediapadm5wifi.rc
+
+# Compatibility shims (Mali EGL x18 guard + HI1102 BT Enhanced Flush proxy)
+PRODUCT_PACKAGES += \
+    libGLES_huawei_compat \
+    android.hardware.bluetooth@1.0-service.huawei-compat
   
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

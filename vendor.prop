@@ -1,0 +1,2 @@
+# Graphics: use Huawei EGL x18 register-guard wrapper for Android 15 SCS
+ro.hardware.egl=huawei_compat

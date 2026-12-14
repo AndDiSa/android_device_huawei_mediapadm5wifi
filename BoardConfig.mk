@@ -11,3 +11,6 @@ include device/huawei/hi3660/BoardConfigCommon.mk
 
 # Assert
 TARGET_OTA_ASSERT_DEVICE := mediapadm5wifi
+
+# Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
