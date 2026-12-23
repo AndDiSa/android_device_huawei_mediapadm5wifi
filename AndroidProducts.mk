@@ -13,7 +13,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-COMMON_LUNCH_CHOICES := lineage_mediapadm5wifi-bp1a-userdebug
+COMMON_LUNCH_CHOICES := lineage_mediapadm5wifi-cp2a-userdebug
 
 PRODUCT_MAKEFILES := \
 	$(LOCAL_DIR)/lineage_mediapadm5wifi.mk
